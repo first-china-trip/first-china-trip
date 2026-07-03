@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8f3ea"/>
+      <stop offset="0.52" stop-color="#d7e6df"/>
+      <stop offset="1" stop-color="#163b33"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6fa6ac"/>
+      <stop offset="1" stop-color="#10202b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#sky)"/>
+  <path d="M0 520 C190 470 320 570 510 518 C690 468 855 470 1200 540 L1200 800 L0 800 Z" fill="url(#water)" opacity="0.9"/>
+  <g fill="#10202b" opacity="0.88">
+    <rect x="110" y="310" width="52" height="210" rx="4"/>
+    <rect x="184" y="250" width="74" height="270" rx="4"/>
+    <rect x="286" y="340" width="48" height="180" rx="4"/>
+    <rect x="840" y="220" width="88" height="320" rx="4"/>
+    <rect x="950" y="300" width="62" height="240" rx="4"/>
+    <rect x="1038" y="260" width="42" height="280" rx="4"/>
+  </g>
+  <path d="M400 514 C520 410 710 410 830 514" fill="none" stroke="#e8753d" stroke-width="18" stroke-linecap="round"/>
+  <path d="M452 512 C550 452 680 452 778 512" fill="none" stroke="#fffaf0" stroke-width="6" stroke-linecap="round" opacity="0.9"/>
+  <circle cx="610" cy="182" r="72" fill="#e8753d" opacity="0.86"/>
+</svg>
